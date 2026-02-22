@@ -1,0 +1,4 @@
+#Thu Feb 12 15:50:57 CST 2026
+base.0=/workspace1/MelodyMini/app/build/intermediates/dex/release/minifyReleaseWithR8/classes.dex
+renamed.0=classes.dex
+path.0=classes.dex
